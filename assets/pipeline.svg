@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 290" width="1000" height="290">
+<defs><filter id="blur" x="-1" y="-1" width="3" height="3"><feGaussianBlur stdDeviation="2"/></filter>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#140c26"/></linearGradient></defs>
+<style>
+  .flow{fill:none;stroke:#3b2a6b;stroke-width:2;stroke-dasharray:5 7;animation:dash 1s linear infinite}
+  @keyframes dash{to{stroke-dashoffset:-24}}
+  .t1{font:600 15px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#e6edf3}
+  .t2{font:400 11px ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;fill:#8b949e}
+  .num{font:500 10px ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;fill:#6e7681}
+  .lbl{font:500 13px ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;fill:#6e7681}
+  .chip{font:500 12px ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;fill:#ddd6fe}
+</style>
+<rect width="1000" height="290" rx="18" fill="url(#bg)"/>
+<text x="24" y="34" class="lbl">// from raw data to a shipped agent</text>
+<text x="976" y="34" text-anchor="end" class="lbl">ml + gen ai</text>
+<path class="flow" d="M152.0 130 L189.0 130"/><path class="flow" d="M317.0 130 L354.0 130"/><path class="flow" d="M482.0 130 L519.0 130"/><path class="flow" d="M647.0 130 L684.0 130"/><path class="flow" d="M812.0 130 L849.0 130"/><circle r="6" fill="#c4b5fd" filter="url(#blur)" opacity="0.9">
+<animateMotion dur="8.0s" repeatCount="indefinite" path="M88 130 L913 130" keyPoints="0;1;1" keyTimes="0;0.6250;1" calcMode="linear"/></circle><g>
+<rect x="24.0" y="98.0" width="128" height="64" rx="12" fill="#11151f" stroke="#30363d" stroke-width="1.5"><animate attributeName="stroke" dur="8.0s" repeatCount="indefinite" values="#30363d;#30363d;#a78bfa;#a78bfa;#30363d;#30363d" keyTimes="0;0.0000;0.0312;0.9250;0.9625;1"/></rect>
+<text x="36.0" y="118" class="num">01</text>
+<text x="88" y="138" text-anchor="middle" class="t1">data</text>
+<text x="88" y="154" text-anchor="middle" class="t2">pandas · numpy</text>
+</g><g opacity="0"><animate attributeName="opacity" dur="8.0s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.0187;0.0500;0.9250;0.9625;1"/>
+<path d="M88 166.0 V226" stroke="#30363d" stroke-dasharray="2 3"/>
+<rect x="28.9" y="230" width="118.2" height="26" rx="13" fill="#1b1035" stroke="#5b21b6"/>
+<text x="88" y="247" text-anchor="middle" class="chip">clean → split</text></g><g>
+<rect x="189.0" y="98.0" width="128" height="64" rx="12" fill="#11151f" stroke="#30363d" stroke-width="1.5"><animate attributeName="stroke" dur="8.0s" repeatCount="indefinite" values="#30363d;#30363d;#a78bfa;#a78bfa;#30363d;#30363d" keyTimes="0;0.1250;0.1562;0.9250;0.9625;1"/></rect>
+<text x="201.0" y="118" class="num">02</text>
+<text x="253" y="138" text-anchor="middle" class="t1">train</text>
+<text x="253" y="154" text-anchor="middle" class="t2">pytorch · tf</text>
+</g><g opacity="0"><animate attributeName="opacity" dur="8.0s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.1437;0.1750;0.9250;0.9625;1"/>
+<path d="M203 222 C223 250 243 262 263 266 S288 270 303 271" fill="none" stroke="#67e8f9" stroke-width="2" stroke-linecap="round" stroke-dasharray="140" stroke-dashoffset="140"><animate attributeName="stroke-dashoffset" dur="8.0s" repeatCount="indefinite" values="140;140;0;0;140;140" keyTimes="0;0.1250;0.2750;0.9250;0.9625;1"/></path>
+<text x="305" y="230" text-anchor="end" class="chip">loss ↓</text></g><g>
+<rect x="354.0" y="98.0" width="128" height="64" rx="12" fill="#11151f" stroke="#30363d" stroke-width="1.5"><animate attributeName="stroke" dur="8.0s" repeatCount="indefinite" values="#30363d;#30363d;#a78bfa;#a78bfa;#30363d;#30363d" keyTimes="0;0.2500;0.2812;0.9250;0.9625;1"/></rect>
+<text x="366.0" y="118" class="num">03</text>
+<text x="418" y="138" text-anchor="middle" class="t1">model</text>
+<text x="418" y="154" text-anchor="middle" class="t2">cnn · yolo · lstm</text>
+</g><g opacity="0"><animate attributeName="opacity" dur="8.0s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.2687;0.3000;0.9250;0.9625;1"/>
+<path d="M418 166.0 V226" stroke="#30363d" stroke-dasharray="2 3"/>
+<rect x="381.1" y="230" width="73.80000000000001" height="26" rx="13" fill="#1b1035" stroke="#5b21b6"/>
+<text x="418" y="247" text-anchor="middle" class="chip">acc 92%</text></g><g>
+<rect x="519.0" y="98.0" width="128" height="64" rx="12" fill="#11151f" stroke="#30363d" stroke-width="1.5"><animate attributeName="stroke" dur="8.0s" repeatCount="indefinite" values="#30363d;#30363d;#a78bfa;#a78bfa;#30363d;#30363d" keyTimes="0;0.3750;0.4062;0.9250;0.9625;1"/></rect>
+<text x="531.0" y="118" class="num">04</text>
+<text x="583" y="138" text-anchor="middle" class="t1">api</text>
+<text x="583" y="154" text-anchor="middle" class="t2">fastapi · node</text>
+</g><g opacity="0"><animate attributeName="opacity" dur="8.0s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.3937;0.4250;0.9250;0.9625;1"/>
+<path d="M583 166.0 V226" stroke="#30363d" stroke-dasharray="2 3"/>
+<rect x="523.9" y="230" width="118.2" height="26" rx="13" fill="#1b1035" stroke="#5b21b6"/>
+<text x="583" y="247" text-anchor="middle" class="chip">20+ endpoints</text></g><g>
+<rect x="684.0" y="98.0" width="128" height="64" rx="12" fill="#11151f" stroke="#30363d" stroke-width="1.5"><animate attributeName="stroke" dur="8.0s" repeatCount="indefinite" values="#30363d;#30363d;#a78bfa;#a78bfa;#30363d;#30363d" keyTimes="0;0.5000;0.5312;0.9250;0.9625;1"/></rect>
+<text x="696.0" y="118" class="num">05</text>
+<text x="748" y="138" text-anchor="middle" class="t1">agent</text>
+<text x="748" y="154" text-anchor="middle" class="t2">langgraph · rag</text>
+</g><g opacity="0"><animate attributeName="opacity" dur="8.0s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.5188;0.5500;0.9250;0.9625;1"/>
+<path d="M748 166.0 V226" stroke="#30363d" stroke-dasharray="2 3"/>
+<rect x="677.8" y="230" width="140.4" height="26" rx="13" fill="#1b1035" stroke="#5b21b6"/>
+<text x="748" y="247" text-anchor="middle" class="chip">grounded answers</text></g><g>
+<rect x="849.0" y="98.0" width="128" height="64" rx="12" fill="#11151f" stroke="#30363d" stroke-width="1.5"><animate attributeName="stroke" dur="8.0s" repeatCount="indefinite" values="#30363d;#30363d;#a78bfa;#a78bfa;#30363d;#30363d" keyTimes="0;0.6250;0.6562;0.9250;0.9625;1"/></rect>
+<text x="861.0" y="118" class="num">06</text>
+<text x="913" y="138" text-anchor="middle" class="t1">ship</text>
+<text x="913" y="154" text-anchor="middle" class="t2">docker · aws</text>
+</g><g opacity="0"><animate attributeName="opacity" dur="8.0s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.6438;0.6750;0.9250;0.9625;1"/>
+<path d="M913 166.0 V226" stroke="#30363d" stroke-dasharray="2 3"/>
+<rect x="876.1" y="230" width="73.80000000000001" height="26" rx="13" fill="#1b1035" stroke="#5b21b6"/>
+<text x="913" y="247" text-anchor="middle" class="chip">ci/cd ✓</text></g>
+</svg>

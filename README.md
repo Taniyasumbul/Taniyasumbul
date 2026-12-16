@@ -21,7 +21,7 @@ I also lead the Gen AI track at KIET's School of AI, ML & DS, where I teach Lang
 <br/>
 
 <p align="center">
-  <img src="./assets/agents.svg" width="100%" alt="How my agents run: request, router, tool and RAG agents, shared state, evals, human approval"/>
+  <img src="./assets/pipeline.svg" width="100%" alt="From raw data to a shipped agent: data, train, model, api, agent, ship"/>
 </p>
 
 <br/>
