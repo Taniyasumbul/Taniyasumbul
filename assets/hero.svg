@@ -17,7 +17,7 @@
   <animate attributeName="width" dur="14.0s" repeatCount="indefinite" calcMode="linear"
     values="0;0;139;139;0;0" keyTimes="0;0.1557;0.2300;0.9000;0.9007;1"/></rect></clipPath><clipPath id="c3"><rect x="564" y="197" height="22" width="0">
   <animate attributeName="width" dur="14.0s" repeatCount="indefinite" calcMode="linear"
-    values="0;0;350;350;0;0" keyTimes="0;0.2550;0.2657;0.9000;0.9007;1"/></rect></clipPath><clipPath id="c4"><rect x="564" y="224" height="22" width="0">
+    values="0;0;316;316;0;0" keyTimes="0;0.2550;0.2657;0.9000;0.9007;1"/></rect></clipPath><clipPath id="c4"><rect x="564" y="224" height="22" width="0">
   <animate attributeName="width" dur="14.0s" repeatCount="indefinite" calcMode="linear"
     values="0;0;206;206;0;0" keyTimes="0;0.3086;0.4286;0.9000;0.9007;1"/></rect></clipPath><clipPath id="c5"><rect x="564" y="251" height="22" width="0">
   <animate attributeName="width" dur="14.0s" repeatCount="indefinite" calcMode="linear"
@@ -46,16 +46,16 @@
 <g class="fade d1"><text x="60" y="112" class="hi">hi, i'm</text></g>
 <g class="fade d2"><text x="56" y="170" class="name">Taniya Sumbul</text></g>
 <rect class="bar" x="60" y="186" width="120" height="4" rx="2" fill="#a78bfa"/>
-<g class="fade d3"><text x="60" y="226" class="sub">AI developer. I build the backend</text>
-<text x="60" y="252" class="sub">that multi-agent systems run on.</text></g>
-<g class="fade d4"><text x="60" y="292" class="tags">langgraph · rag · postgres · fastapi · next.js</text></g>
+<g class="fade d3"><text x="60" y="226" class="sub">AI/ML developer. I train models and</text>
+<text x="60" y="252" class="sub">build the backends agents run on.</text></g>
+<g class="fade d4"><text x="60" y="292" class="tags">pytorch · yolo · langgraph · rag · postgres · fastapi</text></g>
 
 <g class="orb">
 <rect x="546" y="62" width="400" height="252" rx="12" fill="#0a0d14" stroke="#30363d"/>
 <path d="M546 74a12 12 0 0 1 12-12h376a12 12 0 0 1 12 12v18H546z" fill="#161b22"/>
 <circle cx="566" cy="80" r="5.5" fill="#ff5f57"/><circle cx="584" cy="80" r="5.5" fill="#febc2e"/><circle cx="602" cy="80" r="5.5" fill="#28c840"/>
 <text x="746" y="85" text-anchor="middle" style="font-size:12px;fill:#6e7681">~/taniya — zsh</text>
-<text x="566" y="132" clip-path="url(#c0)"><tspan fill="#a78bfa">$</tspan> <tspan fill="#e6edf3">whoami</tspan></text><text x="566" y="159" clip-path="url(#c1)"><tspan fill="#8b949e">taniya · ai developer @ lightning leap</tspan></text><text x="566" y="186" clip-path="url(#c2)"><tspan fill="#a78bfa">$</tspan> <tspan fill="#e6edf3">cat focus.txt</tspan></text><text x="566" y="213" clip-path="url(#c3)"><tspan fill="#8b949e">multi-agent systems · rag · backend apis</tspan></text><text x="566" y="240" clip-path="url(#c4)"><tspan fill="#a78bfa">$</tspan> <tspan fill="#e6edf3">./deploy --with-tests</tspan></text><text x="566" y="267" clip-path="url(#c5)"><tspan fill="#3fb950">✓ shipped to 3 products</tspan></text>
+<text x="566" y="132" clip-path="url(#c0)"><tspan fill="#a78bfa">$</tspan> <tspan fill="#e6edf3">whoami</tspan></text><text x="566" y="159" clip-path="url(#c1)"><tspan fill="#8b949e">taniya · ai developer @ lightning leap</tspan></text><text x="566" y="186" clip-path="url(#c2)"><tspan fill="#a78bfa">$</tspan> <tspan fill="#e6edf3">cat focus.txt</tspan></text><text x="566" y="213" clip-path="url(#c3)"><tspan fill="#8b949e">agents · rag · ml / cv models · apis</tspan></text><text x="566" y="240" clip-path="url(#c4)"><tspan fill="#a78bfa">$</tspan> <tspan fill="#e6edf3">./deploy --with-tests</tspan></text><text x="566" y="267" clip-path="url(#c5)"><tspan fill="#3fb950">✓ shipped to 3 products</tspan></text>
 <rect class="cursor" x="566" y="280" width="8" height="17" fill="#a78bfa"/>
 </g>
 </svg>

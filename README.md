@@ -14,6 +14,8 @@ I'm an AI developer at **Lightning Leap Analytics** and a CS student at KIET (gr
 
 Most of my work is the part of AI products you don't see. I design the LangGraph workflows, write the APIs agents use to call tools and query Postgres, and set up RAG so their answers come from real data instead of guesses. At work, a handful of these workflows took about 40% of the manual effort off a few business processes.
 
+Before agents, I started with classic ML and computer vision: training CNNs and YOLO models, fine-tuning transformers, and running inference on ESP32 boards. That work led to a patented waste-sorting system, and I still train custom models when a problem needs one rather than a prompt.
+
 I also lead the Gen AI track at KIET's School of AI, ML & DS, where I teach LangChain, RAG and LLM basics to around 50 students.
 
 <br/>
@@ -67,11 +69,42 @@ A waste classifier (92% accuracy across 6 classes) connected to IoT sensors, so 
 
 ## Stack
 
-<p>
-  <img src="https://skillicons.dev/icons?i=py,ts,nodejs,nextjs,react,fastapi,flask,postgres,prisma,docker,kubernetes,aws,pytorch,tensorflow,opencv&perline=15" />
-</p>
+<table>
+<tr>
+<td width="20%"><b>Gen AI & agents</b></td>
+<td>
+<img src="https://img.shields.io/badge/LangGraph-161b22?style=flat-square&logo=langchain&logoColor=a78bfa"/>
+<img src="https://img.shields.io/badge/LangChain-161b22?style=flat-square&logo=langchain&logoColor=a78bfa"/>
+<img src="https://img.shields.io/badge/RAG-161b22?style=flat-square&logo=databricks&logoColor=a78bfa"/>
+<img src="https://img.shields.io/badge/LLM_evals-161b22?style=flat-square&logo=checkmarx&logoColor=a78bfa"/>
+<img src="https://img.shields.io/badge/Hugging_Face-161b22?style=flat-square&logo=huggingface&logoColor=a78bfa"/>
+<img src="https://img.shields.io/badge/FAISS_·_Chroma-161b22?style=flat-square&logo=meta&logoColor=a78bfa"/>
+</td>
+</tr>
+<tr>
+<td><b>ML & vision</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&perline=4" height="32"/>
+<br/>
+<img src="https://img.shields.io/badge/Keras-161b22?style=flat-square&logo=keras&logoColor=a78bfa"/>
+<img src="https://img.shields.io/badge/XGBoost-161b22?style=flat-square&logo=xgboost&logoColor=a78bfa"/>
+<img src="https://img.shields.io/badge/Transformers-161b22?style=flat-square&logo=huggingface&logoColor=a78bfa"/>
+<img src="https://img.shields.io/badge/Fine--tuning-161b22?style=flat-square&logo=pytorch&logoColor=a78bfa"/>
+<img src="https://img.shields.io/badge/YOLOv5_/_v8-161b22?style=flat-square&logo=yolo&logoColor=a78bfa"/>
+<img src="https://img.shields.io/badge/CNN_·_LSTM-161b22?style=flat-square&logo=tensorflow&logoColor=a78bfa"/>
+<img src="https://img.shields.io/badge/Pandas_·_NumPy-161b22?style=flat-square&logo=pandas&logoColor=a78bfa"/>
+<img src="https://img.shields.io/badge/ESP32_·_Arduino-161b22?style=flat-square&logo=espressif&logoColor=a78bfa"/>
+</td>
+</tr>
+<tr>
+<td><b>Backend & cloud</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=py,ts,nodejs,nextjs,react,fastapi,flask,postgres,prisma,docker,kubernetes,aws&perline=12" height="32"/>
+</td>
+</tr>
+</table>
 
-<sub>Also LangGraph, LangChain, vector databases, Transformers · AWS Certified AI Practitioner</sub>
+<sub>AWS Certified AI Practitioner · Generative AI with LangChain · Machine Learning (MATLAB)</sub>
 
 ## Activity
 
