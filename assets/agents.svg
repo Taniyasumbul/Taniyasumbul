@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" width="1000" height="300">
+<style>
+  .flow{fill:none;stroke:#3b2a6b;stroke-width:2;stroke-dasharray:5 7;animation:dash 1s linear infinite}
+  @keyframes dash{to{stroke-dashoffset:-24}}
+  .t1{font:600 14px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#e6edf3}
+  .t2{font:400 11.5px ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;fill:#8b949e}
+  .lbl{font:500 13px ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;fill:#6e7681}
+  .pulse{animation:pulse 2.4s ease-in-out infinite}
+  @keyframes pulse{50%{stroke:#6d28d9;stroke-width:2}}
+</style>
+<rect width="1000" height="300" rx="18" fill="#0d1117"/>
+<text x="24" y="30" class="lbl">// how my agents run</text>
+<path class="flow" d="M150 150 C168 150 168 150 185 150"/><path class="flow" d="M315 150 C340 150 340 78 365 78"/><path class="flow" d="M315 150 C340 150 340 222 365 222"/><path class="flow" d="M495 78 C520 78 520 150 545 150"/><path class="flow" d="M495 222 C520 222 520 150 545 150"/><path class="flow" d="M675 150 C690 150 690 150 705 150"/><path class="flow" d="M835 150 C845 150 845 150 855 150"/>
+<g><rect x="20.0" y="121.0" width="130" height="58" rx="10" fill="#11151f" stroke="#30363d" />
+<text x="85" y="147" text-anchor="middle" class="t1">request</text>
+<text x="85" y="165" text-anchor="middle" class="t2">user / trigger</text></g><g><rect x="185.0" y="121.0" width="130" height="58" rx="10" fill="#11151f" stroke="#a78bfa" class="pulse"/>
+<text x="250" y="147" text-anchor="middle" class="t1">router</text>
+<text x="250" y="165" text-anchor="middle" class="t2">picks the path</text></g><g><rect x="365.0" y="49.0" width="130" height="58" rx="10" fill="#11151f" stroke="#30363d" />
+<text x="430" y="75" text-anchor="middle" class="t1">tool agent</text>
+<text x="430" y="93" text-anchor="middle" class="t2">20+ REST APIs</text></g><g><rect x="365.0" y="193.0" width="130" height="58" rx="10" fill="#11151f" stroke="#30363d" />
+<text x="430" y="219" text-anchor="middle" class="t1">rag agent</text>
+<text x="430" y="237" text-anchor="middle" class="t2">vector db + pg</text></g><g><rect x="545.0" y="121.0" width="130" height="58" rx="10" fill="#11151f" stroke="#a78bfa" class="pulse"/>
+<text x="610" y="147" text-anchor="middle" class="t1">shared state</text>
+<text x="610" y="165" text-anchor="middle" class="t2">langgraph</text></g><g><rect x="705.0" y="121.0" width="130" height="58" rx="10" fill="#11151f" stroke="#30363d" />
+<text x="770" y="147" text-anchor="middle" class="t1">evals</text>
+<text x="770" y="165" text-anchor="middle" class="t2">weekly scoring</text></g><g><rect x="855.0" y="121.0" width="130" height="58" rx="10" fill="#11151f" stroke="#30363d" />
+<text x="920" y="147" text-anchor="middle" class="t1">human ok</text>
+<text x="920" y="165" text-anchor="middle" class="t2">then it ships</text></g>
+<circle r="5" fill="#c4b5fd"><animateMotion dur="4s" repeatCount="indefinite" path="M150 150 C168 150 168 150 185 150 L315 150 C340 150 340 78 365 78 L495 78 C520 78 520 150 545 150 L675 150 C690 150 690 150 705 150 L835 150 C845 150 845 150 855 150"/></circle>
+<circle r="5" fill="#67e8f9"><animateMotion dur="4s" begin="-2s" repeatCount="indefinite" path="M150 150 C168 150 168 150 185 150 L315 150 C340 150 340 222 365 222 L495 222 C520 222 520 150 545 150 L675 150 C690 150 690 150 705 150 L835 150 C845 150 845 150 855 150"/></circle>
+</svg>
