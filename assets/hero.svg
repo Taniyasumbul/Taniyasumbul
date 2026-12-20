@@ -1,27 +1,46 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" width="1000" height="300">
-<defs><clipPath id="c0"><rect x="582" y="101" height="22" width="0"><animate attributeName="width" dur="14.0s" repeatCount="indefinite" values="0;0;69;69;0;0" keyTimes="0;0.0429;0.0786;0.9000;0.9007;1"/></rect></clipPath><clipPath id="c1"><rect x="582" y="126" height="22" width="0"><animate attributeName="width" dur="14.0s" repeatCount="indefinite" values="0;0;264;264;0;0" keyTimes="0;0.0929;0.1036;0.9000;0.9007;1"/></rect></clipPath><clipPath id="c2"><rect x="582" y="151" height="22" width="0"><animate attributeName="width" dur="14.0s" repeatCount="indefinite" values="0;0;233;233;0;0" keyTimes="0;0.1571;0.2571;0.9000;0.9007;1"/></rect></clipPath><clipPath id="c3"><rect x="582" y="176" height="22" width="0"><animate attributeName="width" dur="14.0s" repeatCount="indefinite" values="0;0;210;210;0;0" keyTimes="0;0.2786;0.2893;0.9000;0.9007;1"/></rect></clipPath><clipPath id="c4"><rect x="582" y="201" height="22" width="0"><animate attributeName="width" dur="14.0s" repeatCount="indefinite" values="0;0;178;178;0;0" keyTimes="0;0.3429;0.4143;0.9000;0.9007;1"/></rect></clipPath><clipPath id="c5"><rect x="582" y="226" height="22" width="0"><animate attributeName="width" dur="14.0s" repeatCount="indefinite" values="0;0;233;233;0;0" keyTimes="0;0.4357;0.4464;0.9000;0.9007;1"/></rect></clipPath></defs>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 310" width="1000" height="310">
+<defs>
+  <linearGradient id="neon" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#a78bfa"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+  <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#a78bfa" stop-opacity=".9"/><stop offset=".35" stop-color="#30363d" stop-opacity=".6"/>
+    <stop offset=".65" stop-color="#30363d" stop-opacity=".6"/><stop offset="1" stop-color="#22d3ee" stop-opacity=".9"/>
+    <animateTransform attributeName="gradientTransform" type="rotate" values="0 .5 .5;360 .5 .5" dur="10s" repeatCount="indefinite"/>
+  </linearGradient>
+  <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#ffffff" fill-opacity=".06"/></pattern>
+  <radialGradient id="aura" cx=".2" cy="0" r=".7"><stop offset="0" stop-color="#a78bfa" stop-opacity=".16"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/>
+    <animate attributeName="cx" values=".15;.85;.15" dur="16s" repeatCount="indefinite"/></radialGradient>
+  <radialGradient id="aura2" cx=".9" cy="1" r=".6"><stop offset="0" stop-color="#22d3ee" stop-opacity=".10"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
+  <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><clipPath id="c0"><rect x="578" y="103" height="22" width="0"><animate attributeName="width" dur="14.0s" repeatCount="indefinite" values="0;0;69;69;0;0" keyTimes="0;0.0429;0.0786;0.9000;0.9007;1"/></rect></clipPath><clipPath id="c1"><rect x="578" y="128" height="22" width="0"><animate attributeName="width" dur="14.0s" repeatCount="indefinite" values="0;0;311;311;0;0" keyTimes="0;0.0929;0.1036;0.9000;0.9007;1"/></rect></clipPath><clipPath id="c2"><rect x="578" y="153" height="22" width="0"><animate attributeName="width" dur="14.0s" repeatCount="indefinite" values="0;0;257;257;0;0" keyTimes="0;0.1571;0.2571;0.9000;0.9007;1"/></rect></clipPath><clipPath id="c3"><rect x="578" y="178" height="22" width="0"><animate attributeName="width" dur="14.0s" repeatCount="indefinite" values="0;0;210;210;0;0" keyTimes="0;0.2786;0.2893;0.9000;0.9007;1"/></rect></clipPath><clipPath id="c4"><rect x="578" y="203" height="22" width="0"><animate attributeName="width" dur="14.0s" repeatCount="indefinite" values="0;0;178;178;0;0" keyTimes="0;0.3429;0.4214;0.9000;0.9007;1"/></rect></clipPath><clipPath id="c5"><rect x="578" y="228" height="22" width="0"><animate attributeName="width" dur="14.0s" repeatCount="indefinite" values="0;0;296;296;0;0" keyTimes="0;0.4429;0.4536;0.9000;0.9007;1"/></rect></clipPath>
+  <linearGradient id="scan" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#a78bfa" stop-opacity="0"/><stop offset=".5" stop-color="#22d3ee" stop-opacity=".9"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/></linearGradient>
+</defs>
 <style>
-  .name{font:700 50px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#f0f6fc;letter-spacing:-1px}
-  .role{font:500 19px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#c9d1d9}
-  .meta{font:400 13px ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;fill:#6e7681}
+  .hi{font:500 14px ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;fill:#22d3ee}
+  .name{font:800 52px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#f0f6fc;letter-spacing:-1.5px}
+  .role{font:700 21px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+  .meta{font:400 13px ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;fill:#8b949e}
   .term{font:400 13px ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}
   .bar{font:400 11.5px ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;fill:#6e7681}
-  .in{opacity:0;animation:in .7s ease-out forwards}
-  .d1{animation-delay:.1s} .d2{animation-delay:.3s} .d3{animation-delay:.5s}
-  @keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+  .in{opacity:0;animation:in .8s cubic-bezier(.2,.8,.2,1) forwards}
+  .d1{animation-delay:.05s} .d2{animation-delay:.25s} .d3{animation-delay:.45s} .d4{animation-delay:.65s}
+  @keyframes in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
   .cur{animation:b 1s steps(1) infinite} @keyframes b{50%{opacity:0}}
+  .pulse{animation:p 2s ease-in-out infinite} @keyframes p{50%{opacity:.35}}
 </style>
-<rect x=".5" y=".5" width="999" height="299" rx="12" fill="#0d1117" stroke="#30363d"/>
-<g class="in d1"><text x="56" y="132" class="name">Taniya Sumbul</text></g>
-<g class="in d2"><text x="58" y="172" class="role">AI/ML + backend engineer</text></g>
-<g class="in d3">
-  <rect x="58" y="196" width="32" height="3" rx="1.5" fill="#a78bfa"/>
-  <text x="58" y="232" class="meta">lightning leap analytics · kiet '27</text>
+<rect x="1" y="1" width="998" height="308" rx="14" fill="#090b10"/><rect x="1" y="1" width="998" height="308" rx="14" fill="url(#dots)"/><rect x="1" y="1" width="998" height="308" rx="14" fill="url(#aura)"/><rect x="1" y="1" width="998" height="308" rx="14" fill="url(#aura2)"/><rect x="1" y="1" width="998" height="308" rx="14" fill="none" stroke="url(#edge)" stroke-width="1.5"/>
+<g class="in d1"><circle cx="62" cy="91" r="4" fill="#3fb950" class="pulse"/><text x="74" y="96" class="hi">hi, i'm</text></g>
+<g class="in d2"><text x="56" y="150" class="name">Taniya Sumbul</text></g>
+<g class="in d3"><text x="58" y="186" class="role" fill="url(#neon)">AI Developer · AI/ML + Backend</text></g>
+<g class="in d4">
+  <rect x="58" y="206" width="190" height="2" rx="1" fill="url(#neon)" opacity=".8"/>
+  <text x="58" y="238" class="meta">ml · deep learning · gen ai · llms · rag</text>
+  <text x="58" y="262" class="meta">@ lightning leap analytics · kiet '27</text>
 </g>
-<rect x="560.5" y="56.5" width="384" height="214" rx="8" fill="#010409" stroke="#30363d"/>
-<line x1="561" y1="86.5" x2="944" y2="86.5" stroke="#21262d"/>
-<text x="578" y="76" class="bar">~/taniya</text>
-<text x="928" y="76" text-anchor="end" class="bar">zsh</text>
-<text x="584" y="116" class="term" clip-path="url(#c0)" xml:space="preserve"><tspan fill="#a78bfa">$ </tspan><tspan fill="#e6edf3">whoami</tspan></text><text x="584" y="141" class="term" clip-path="url(#c1)" xml:space="preserve"><tspan fill="#8b949e">taniya · ai/ml + backend engineer</tspan></text><text x="584" y="166" class="term" clip-path="url(#c2)" xml:space="preserve"><tspan fill="#a78bfa">$ </tspan><tspan fill="#e6edf3">python train.py --epochs 20</tspan></text><text x="584" y="191" class="term" clip-path="url(#c3)" xml:space="preserve"><tspan fill="#3fb950">epoch 20/20 · val_acc 0.92</tspan></text><text x="584" y="216" class="term" clip-path="url(#c4)" xml:space="preserve"><tspan fill="#a78bfa">$ </tspan><tspan fill="#e6edf3">docker compose up -d</tspan></text><text x="584" y="241" class="term" clip-path="url(#c5)" xml:space="preserve"><tspan fill="#3fb950">✓ api   ✓ agents   ✓ postgres</tspan></text>
-<rect class="cur" x="584" y="253" width="7" height="15" fill="#a78bfa"/>
+<rect x="556" y="52" width="396" height="220" rx="10" fill="#05070b" stroke="#30363d"/>
+<rect x="556" y="52" width="396" height="2" rx="1" fill="url(#neon)" opacity=".7"/>
+<line x1="556" y1="86.5" x2="952" y2="86.5" stroke="#21262d"/>
+<circle cx="574" cy="70" r="4" fill="#30363d"/><circle cx="588" cy="70" r="4" fill="#30363d"/><circle cx="602" cy="70" r="4" fill="#30363d"/>
+<text x="754" y="74" text-anchor="middle" class="bar">~/taniya</text>
+<text x="580" y="118" class="term" clip-path="url(#c0)" xml:space="preserve"><tspan fill="#a78bfa">$ </tspan><tspan fill="#e6edf3">whoami</tspan></text><text x="580" y="143" class="term" clip-path="url(#c1)" xml:space="preserve"><tspan fill="#8b949e">taniya · ai developer · ai/ml + backend</tspan></text><text x="580" y="168" class="term" clip-path="url(#c2)" xml:space="preserve"><tspan fill="#a78bfa">$ </tspan><tspan fill="#e6edf3">python train.py --model yolov8</tspan></text><text x="580" y="193" class="term" clip-path="url(#c3)" xml:space="preserve"><tspan fill="#3fb950">epoch 20/20 · val_acc 0.92</tspan></text><text x="580" y="218" class="term" clip-path="url(#c4)" xml:space="preserve"><tspan fill="#a78bfa">$ </tspan><tspan fill="#e6edf3">docker compose up -d</tspan></text><text x="580" y="243" class="term" clip-path="url(#c5)" xml:space="preserve"><tspan fill="#22d3ee">✓ api   ✓ agents   ✓ rag   ✓ postgres</tspan></text>
+<rect class="cur" x="580" y="255" width="7" height="15" fill="#22d3ee"/>
+<rect x="556" y="86" width="120" height="1.5" fill="url(#scan)" opacity=".8"><animate attributeName="x" values="556;832;556" dur="6s" repeatCount="indefinite"/></rect>
 </svg>
