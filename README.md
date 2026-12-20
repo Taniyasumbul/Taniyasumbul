@@ -8,14 +8,14 @@
   <a href="https://omnichan.studio"><img src="https://img.shields.io/badge/building-omnichan.studio-a78bfa?style=flat-square&labelColor=161b22"/></a>
 </p>
 
-AI developer at **Lightning Leap Analytics** and CS student at KIET ('27). I build LangGraph agents, RAG and the APIs behind them, and train CNN / YOLO models when a problem needs one. I also lead the Gen AI track at KIET's School of AI, ML & DS.
+AI developer at **Lightning Leap Analytics** and CS student at KIET ('27).
+
+I work across AI/ML and backend. On the ML side I've trained CNN, YOLO and LSTM models, fine-tuned transformers, and run models on ESP32 boards, including a patented waste-sorting system. On the Gen AI side I build LangGraph agents and RAG pipelines, along with the FastAPI / Node APIs and Postgres they run on.
+
+I also lead the Gen AI track at KIET's School of AI, ML & DS, teaching LangChain, RAG and LLM basics to about 50 students.
 
 <p align="center">
   <img src="./assets/pipeline.svg" width="100%" alt="ML pipeline: data, train, model, api, agent, ship"/>
-</p>
-
-<p align="center">
-  <img src="./assets/backend.svg" width="100%" alt="Backend: requests passing auth, tenant, RBAC and handler before reaching Postgres, LangGraph agents or the Ads APIs, with a live API log"/>
 </p>
 
 ## Projects
