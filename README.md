@@ -24,6 +24,20 @@ I also lead the Gen AI track at KIET's School of AI, ML & DS, where I teach Lang
   <img src="./assets/pipeline.svg" width="100%" alt="From raw data to a shipped agent: data, train, model, api, agent, ship"/>
 </p>
 
+## Backend
+
+<p align="center">
+  <img src="./assets/backend.svg" width="100%" alt="Requests through OmniChan's backend: each passes auth, tenant isolation, RBAC and the handler before reaching Postgres, LangGraph agents or the Ads APIs; one is denied at RBAC with a 403, and each writes a line to a live API log"/>
+</p>
+
+<table>
+<tr><td width="20%"><b>APIs</b></td><td>20+ REST endpoints in Node.js and FastAPI · Google, Meta and LinkedIn Ads integrations · tool APIs that LangGraph agents call</td></tr>
+<tr><td><b>Data</b></td><td>PostgreSQL schema design with Prisma · Neon serverless Postgres · MongoDB</td></tr>
+<tr><td><b>Multi-tenant SaaS</b></td><td>Tenant isolation · role-based access control · encrypted credentials · full audit log</td></tr>
+<tr><td><b>Agent infra</b></td><td>Human-approval gates before anything is published or spent · agent state persisted in Postgres</td></tr>
+<tr><td><b>Shipping</b></td><td>Tests · Docker · CI/CD with GitHub Actions · Kubernetes · AWS</td></tr>
+</table>
+
 <br/>
 
 ## Things I've built
