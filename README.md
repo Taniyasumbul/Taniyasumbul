@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/hero.svg" width="100%" alt="Taniya Sumbul — AI/ML and backend engineer"/>
+  <img src="./assets/hero.svg" width="100%" alt="Taniya Sumbul — AI developer"/>
 </p>
 
 <p align="center">
@@ -113,16 +113,7 @@ A waste classifier (92% accuracy across 6 classes) connected to IoT sensors, so 
 <tr>
 <td><b>Backend & cloud</b></td>
 <td>
-<img src="https://skillicons.dev/icons?i=py,ts,js,java,cpp,nodejs,nextjs,react,fastapi,flask,postgres,prisma,mongodb,docker,kubernetes,aws,githubactions,linux&perline=18" height="32"/>
-<br/>
-<img src="https://img.shields.io/badge/REST_APIs-161b22?style=flat-square&logo=fastapi&logoColor=a78bfa"/>
-<img src="https://img.shields.io/badge/SQL_·_schema_design-161b22?style=flat-square&logo=postgresql&logoColor=a78bfa"/>
-<img src="https://img.shields.io/badge/Neon-161b22?style=flat-square&logo=postgresql&logoColor=a78bfa"/>
-<img src="https://img.shields.io/badge/Multi--tenancy-161b22?style=flat-square&logo=cloudflare&logoColor=a78bfa"/>
-<img src="https://img.shields.io/badge/RBAC-161b22?style=flat-square&logo=auth0&logoColor=a78bfa"/>
-<img src="https://img.shields.io/badge/Audit_logging-161b22?style=flat-square&logo=databricks&logoColor=a78bfa"/>
-<img src="https://img.shields.io/badge/Testing-161b22?style=flat-square&logo=pytest&logoColor=a78bfa"/>
-<img src="https://img.shields.io/badge/CI/CD-161b22?style=flat-square&logo=githubactions&logoColor=a78bfa"/>
+<img src="https://skillicons.dev/icons?i=py,ts,nodejs,nextjs,react,fastapi,flask,postgres,prisma,docker,kubernetes,aws&perline=12" height="32"/>
 </td>
 </tr>
 </table>
