@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/hero.svg" width="100%" alt="Taniya Sumbul, AI/ML and backend engineer"/>
+  <img src="./assets/hero.svg?v=3" width="100%" alt="Taniya Sumbul, AI/ML and backend engineer"/>
 </p>
 
 <p align="center">
@@ -15,7 +15,7 @@ I work across AI/ML and backend. On the ML side I've trained CNN, YOLO and LSTM 
 I also lead the Gen AI track at KIET's School of AI, ML & DS, teaching LangChain, RAG and LLM basics to about 50 students.
 
 <p align="center">
-  <img src="./assets/pipeline.svg" width="100%" alt="ML pipeline: data, train, model, api, agent, ship"/>
+  <img src="./assets/pipeline.svg?v=3" width="100%" alt="ML pipeline: data, train, model, api, agent, ship"/>
 </p>
 
 ## Projects
