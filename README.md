@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/hero.svg" width="100%" alt="Taniya Sumbul — AI developer"/>
+  <img src="./assets/hero.svg" width="100%" alt="Taniya Sumbul — AI/ML and backend engineer"/>
 </p>
 
 <p align="center">
@@ -23,6 +23,20 @@ I also lead the Gen AI track at KIET's School of AI, ML & DS, where I teach Lang
 <p align="center">
   <img src="./assets/pipeline.svg" width="100%" alt="From raw data to a shipped agent: data, train, model, api, agent, ship"/>
 </p>
+
+## Backend
+
+<p align="center">
+  <img src="./assets/backend.svg" width="100%" alt="Requests through OmniChan's backend: each passes auth, tenant isolation, RBAC and the handler before reaching Postgres, LangGraph agents or the Ads APIs; one is denied at RBAC with a 403, and each writes a line to a live API log"/>
+</p>
+
+<table>
+<tr><td width="20%"><b>APIs</b></td><td>20+ REST endpoints in Node.js and FastAPI · Google, Meta and LinkedIn Ads integrations · tool APIs that LangGraph agents call</td></tr>
+<tr><td><b>Data</b></td><td>PostgreSQL schema design with Prisma · Neon serverless Postgres · MongoDB</td></tr>
+<tr><td><b>Multi-tenant SaaS</b></td><td>Tenant isolation · role-based access control · encrypted credentials · full audit log</td></tr>
+<tr><td><b>Agent infra</b></td><td>Human-approval gates before anything is published or spent · agent state persisted in Postgres</td></tr>
+<tr><td><b>Shipping</b></td><td>Tests · Docker · CI/CD with GitHub Actions · Kubernetes · AWS</td></tr>
+</table>
 
 <br/>
 
@@ -99,7 +113,16 @@ A waste classifier (92% accuracy across 6 classes) connected to IoT sensors, so 
 <tr>
 <td><b>Backend & cloud</b></td>
 <td>
-<img src="https://skillicons.dev/icons?i=py,ts,nodejs,nextjs,react,fastapi,flask,postgres,prisma,docker,kubernetes,aws&perline=12" height="32"/>
+<img src="https://skillicons.dev/icons?i=py,ts,js,java,cpp,nodejs,nextjs,react,fastapi,flask,postgres,prisma,mongodb,docker,kubernetes,aws,githubactions,linux&perline=18" height="32"/>
+<br/>
+<img src="https://img.shields.io/badge/REST_APIs-161b22?style=flat-square&logo=fastapi&logoColor=a78bfa"/>
+<img src="https://img.shields.io/badge/SQL_·_schema_design-161b22?style=flat-square&logo=postgresql&logoColor=a78bfa"/>
+<img src="https://img.shields.io/badge/Neon-161b22?style=flat-square&logo=postgresql&logoColor=a78bfa"/>
+<img src="https://img.shields.io/badge/Multi--tenancy-161b22?style=flat-square&logo=cloudflare&logoColor=a78bfa"/>
+<img src="https://img.shields.io/badge/RBAC-161b22?style=flat-square&logo=auth0&logoColor=a78bfa"/>
+<img src="https://img.shields.io/badge/Audit_logging-161b22?style=flat-square&logo=databricks&logoColor=a78bfa"/>
+<img src="https://img.shields.io/badge/Testing-161b22?style=flat-square&logo=pytest&logoColor=a78bfa"/>
+<img src="https://img.shields.io/badge/CI/CD-161b22?style=flat-square&logo=githubactions&logoColor=a78bfa"/>
 </td>
 </tr>
 </table>
